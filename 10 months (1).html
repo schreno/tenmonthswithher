@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>10 months</title>
+<meta name="claude:search" content="a plain, unstyled text page in default browser formatting, split into four pages that you move through with ordinary next and back links. a heading, a date and a personal message in a mix of english and tagalog, like an old basic html site.">
+<style>body{max-width:38em;margin:0 auto;padding:1em}</style>
+</head>
+<body>
+
+<section id="p1">
+<h1>10 months</h1>
+<p>8 dec 2026</p>
+<hr>
+<p>cara,</p>
+<p>sabi mo kahapon empty ka. i know you're tired and ayokong dagdagan yun. i didn't send this to change your mind, gusto ko lang mag-sorry nang maayos. hindi mo kailangan basahin lahat agad. you can read it whenever you're ready, or hindi na rin, okay lang.</p>
+<hr>
+<p>1/4 &nbsp; <a href="#p2">next &gt;&gt;</a></p>
+</section>
+
+<section id="p2">
+<p>it's not even just about today. 10 months na ko nag-ooverthink, nag-aaway tayo, and ikaw lagi nag-eexplain ulit at ulit. kahit simpleng bagay lang, nagiging away kasi hindi ko maiwan sa isip ko. ikaw yung napapagod sa kakareassure sakin.</p>
+<p>sabi mo sa chat na ayaw mo makipag-date sa taong hindi naniniwala sayo. tama ka dun. kahit ilang beses mong ipaliwanag, bumabalik pa rin ako sa duda ko, and hindi ko man sinasadya, yun yung naramdaman mo.</p>
+<p>nakita ko sa chat na pagod ka na talaga. sabi mo tinotolerate mo na lang yung behavior ko araw-araw, and nakakadrain na. hindi ko yun naintindihan agad kasi puro "bakit mo ko iiwan" yung nasa isip ko. pero habang binabasa ko ulit yung sinabi mo, ngayon ko lang nakita kung gaano ka na katagal napapagod nang hindi ko napapansin.</p>
+<hr>
+<p>2/4 &nbsp; <a href="#p1">&lt;&lt; back</a> | <a href="#p3">next &gt;&gt;</a></p>
+</section>
+
+<section id="p3">
+<p>pinaikot ko na naman yung worries, insecurities, at overthinking ko kanina instead of trusting you. tapos nung sinabi mong ayaw mo na, nagmakaawa pa ko instead of just listening to you.</p>
+<p>gumagawa sana ako ng website for you today. sabi mo itapon ko so tinapon ko. i'm not saying this para ma-guilt ka—alam kong ilang beses mo nang sinabing hindi mo kailangan ng sorry, pero gusto ko lang din sana may maiwan akong kahit message man lang because you deserve an apology.</p>
+<hr>
+<p>3/4 &nbsp; <a href="#p2">&lt;&lt; back</a> | <a href="#p4">next &gt;&gt;</a></p>
+</section>
+
+<section id="p4">
+<p>hindi ko hinihingi na bumalik ka. gusto ko lang malaman mo na narinig kita, kahit late na.</p>
+<p>you don't have to reply. you don't have to forgive me tonight, or even at all. whatever you decide, i'll respect it.</p>
+<p>sorry talaga, cara.</p>
+<p>carl</p>
+<hr>
+<p>4/4 &nbsp; <a href="#p3">&lt;&lt; back</a></p>
+</section>
+
+<script>
+function go(){
+  var h=location.hash.slice(1)||"p1",ss=document.querySelectorAll("section"),ok=false;
+  ss.forEach(function(s){if(s.id==h)ok=true});
+  if(!ok)h="p1";
+  ss.forEach(function(s){s.hidden=s.id!=h});
+  window.scrollTo(0,0)}
+addEventListener("hashchange",go);go();
+</script>
+
+</body>
+</html>
